@@ -1,6 +1,6 @@
 package polymorphism;
 
-public class child extends Parent
+public class Child extends Parent
 {
 	public void print(int a, int b)
 	{
@@ -11,7 +11,7 @@ public class child extends Parent
 
 	public static void main(String[] args) 
 	{
-		child obj = new child();
+		Child obj = new Child();
 		obj.print(10,5);
 
 	}
