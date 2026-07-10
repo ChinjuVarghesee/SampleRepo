@@ -3,13 +3,13 @@ package abstraction;
 public abstract class Parent 
 {
 	
-	public void print()
+	public void print()   // non abstract method
 	{
 		System.out.println("Instance method");
 	}
 	
-	public abstract void display();
-	public abstract void display1();
+	public abstract void display(); //abstarct method
+	public abstract void display1(); //abstarct method
 	
 
 	
